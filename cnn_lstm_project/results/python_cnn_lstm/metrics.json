@@ -1,0 +1,33 @@
+{
+  "classes": [
+    "CricketShot",
+    "PlayingGuitar",
+    "Punch"
+  ],
+  "train_videos": 120,
+  "validation_videos": 24,
+  "test_videos": 36,
+  "image_size": 64,
+  "sequence_length": 16,
+  "epochs": 20,
+  "batch_size": 8,
+  "validation_size": 0.2,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "feature_dim": 128,
+  "hidden_size": 128,
+  "use_augmentation": false,
+  "normalization_mean": [
+    0.36860036849975586,
+    0.35525718331336975,
+    0.33630701899528503
+  ],
+  "normalization_std": [
+    0.25262144207954407,
+    0.2506136894226074,
+    0.247763529419899
+  ],
+  "best_val_accuracy": 1.0,
+  "test_accuracy": 0.8611111111111112,
+  "test_loss": 0.47403309121727943
+}
