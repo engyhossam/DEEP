@@ -4,30 +4,35 @@
     "PlayingGuitar",
     "Punch"
   ],
-  "train_videos": 120,
-  "validation_videos": 24,
+  "train_videos": 300,
+  "validation_videos": 60,
   "test_videos": 36,
+  "seed": 42,
   "image_size": 64,
   "sequence_length": 16,
-  "epochs": 20,
+  "epochs": 25,
   "batch_size": 8,
   "validation_size": 0.2,
   "learning_rate": 0.001,
   "weight_decay": 0.0001,
   "feature_dim": 128,
   "hidden_size": 128,
-  "use_augmentation": false,
+  "encoder": "simple",
+  "freeze_backbone": false,
+  "use_augmentation": true,
+  "label_smoothing": 0.05,
+  "class_weights": null,
   "normalization_mean": [
-    0.36860036849975586,
-    0.35525718331336975,
-    0.33630701899528503
+    0.33404627442359924,
+    0.3235831558704376,
+    0.2915187478065491
   ],
   "normalization_std": [
-    0.25262144207954407,
-    0.2506136894226074,
-    0.247763529419899
+    0.2544717490673065,
+    0.25319764018058777,
+    0.2459358423948288
   ],
   "best_val_accuracy": 1.0,
-  "test_accuracy": 0.8611111111111112,
-  "test_loss": 0.47403309121727943
+  "test_accuracy": 0.8888888888888888,
+  "test_loss": 0.4165787332587772
 }

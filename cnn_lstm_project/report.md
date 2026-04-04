@@ -6,7 +6,7 @@ Human Activity Recognition from ordered video frame sequences.
 ## Dataset
 - Dataset: UCF101 Top-5 subset already downloaded in the project.
 - Selected classes: CricketShot, PlayingGuitar, Punch
-- Train videos used before validation split: 120
+- Train videos used before validation split: 300
 - Validation split: 20% from the selected training videos
 - Test videos used: 36
 - Frame size: 64x64
@@ -26,15 +26,15 @@ Human Activity Recognition from ordered video frame sequences.
 - Classifier: Dropout + fully connected layers
 
 ## Split Summary
-- Train subset videos: {'CricketShot': 40, 'PlayingGuitar': 40, 'Punch': 40}
-- Validation videos: {'Punch': 8, 'PlayingGuitar': 8, 'CricketShot': 8}
+- Train subset videos: {'CricketShot': 100, 'PlayingGuitar': 100, 'Punch': 100}
+- Validation videos: {'CricketShot': 20, 'Punch': 20, 'PlayingGuitar': 20}
 - Test videos: {'CricketShot': 12, 'PlayingGuitar': 12, 'Punch': 12}
 
 ## Final Results
 - Best validation accuracy: 100.00%
-- Test accuracy: 86.11%
-- Test loss: 0.4740
-- Epochs: 20
+- Test accuracy: 88.89%
+- Test loss: 0.4166
+- Epochs: 25
 - Batch size: 8
 
 ## Notes
@@ -44,12 +44,12 @@ Human Activity Recognition from ordered video frame sequences.
 ## Prediction Examples
 | # | Video | Actual | Predicted | Confidence | Correct | Preview |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | v_CricketShot_g01_c01.avi | CricketShot | CricketShot | 92.20% | Yes | results/python_cnn_lstm/prediction_examples/01_v_CricketShot_g01_c01_actual_CricketShot_pred_CricketShot.png |
-| 2 | v_CricketShot_g01_c02.avi | CricketShot | CricketShot | 85.12% | Yes | results/python_cnn_lstm/prediction_examples/02_v_CricketShot_g01_c02_actual_CricketShot_pred_CricketShot.png |
-| 3 | v_CricketShot_g01_c03.avi | CricketShot | CricketShot | 78.51% | Yes | results/python_cnn_lstm/prediction_examples/03_v_CricketShot_g01_c03_actual_CricketShot_pred_CricketShot.png |
-| 4 | v_CricketShot_g01_c04.avi | CricketShot | CricketShot | 74.66% | Yes | results/python_cnn_lstm/prediction_examples/04_v_CricketShot_g01_c04_actual_CricketShot_pred_CricketShot.png |
-| 5 | v_CricketShot_g01_c05.avi | CricketShot | CricketShot | 68.03% | Yes | results/python_cnn_lstm/prediction_examples/05_v_CricketShot_g01_c05_actual_CricketShot_pred_CricketShot.png |
-| 6 | v_CricketShot_g01_c06.avi | CricketShot | CricketShot | 83.85% | Yes | results/python_cnn_lstm/prediction_examples/06_v_CricketShot_g01_c06_actual_CricketShot_pred_CricketShot.png |
+| 1 | v_CricketShot_g01_c01.avi | CricketShot | CricketShot | 96.66% | Yes | results/python_cnn_lstm/prediction_examples/01_v_CricketShot_g01_c01_actual_CricketShot_pred_CricketShot.png |
+| 2 | v_CricketShot_g01_c02.avi | CricketShot | CricketShot | 95.54% | Yes | results/python_cnn_lstm/prediction_examples/02_v_CricketShot_g01_c02_actual_CricketShot_pred_CricketShot.png |
+| 3 | v_CricketShot_g01_c03.avi | CricketShot | CricketShot | 95.52% | Yes | results/python_cnn_lstm/prediction_examples/03_v_CricketShot_g01_c03_actual_CricketShot_pred_CricketShot.png |
+| 4 | v_CricketShot_g01_c04.avi | CricketShot | CricketShot | 95.31% | Yes | results/python_cnn_lstm/prediction_examples/04_v_CricketShot_g01_c04_actual_CricketShot_pred_CricketShot.png |
+| 5 | v_CricketShot_g01_c05.avi | CricketShot | CricketShot | 95.81% | Yes | results/python_cnn_lstm/prediction_examples/05_v_CricketShot_g01_c05_actual_CricketShot_pred_CricketShot.png |
+| 6 | v_CricketShot_g01_c06.avi | CricketShot | CricketShot | 96.17% | Yes | results/python_cnn_lstm/prediction_examples/06_v_CricketShot_g01_c06_actual_CricketShot_pred_CricketShot.png |
 
 ## Output Files
 - results/python_cnn_lstm/training_curves.png

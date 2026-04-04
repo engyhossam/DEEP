@@ -321,6 +321,486 @@
   },
   {
     "split": "train",
+    "label": "CricketShot",
+    "video_name": "v_CricketShot_g13_c06.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\CricketShot\\v_CricketShot_g13_c06.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "CricketShot",
+    "video_name": "v_CricketShot_g13_c07.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\CricketShot\\v_CricketShot_g13_c07.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "CricketShot",
+    "video_name": "v_CricketShot_g14_c01.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\CricketShot\\v_CricketShot_g14_c01.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "CricketShot",
+    "video_name": "v_CricketShot_g14_c02.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\CricketShot\\v_CricketShot_g14_c02.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "CricketShot",
+    "video_name": "v_CricketShot_g14_c03.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\CricketShot\\v_CricketShot_g14_c03.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "CricketShot",
+    "video_name": "v_CricketShot_g14_c04.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\CricketShot\\v_CricketShot_g14_c04.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "CricketShot",
+    "video_name": "v_CricketShot_g14_c05.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\CricketShot\\v_CricketShot_g14_c05.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "CricketShot",
+    "video_name": "v_CricketShot_g14_c06.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\CricketShot\\v_CricketShot_g14_c06.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "CricketShot",
+    "video_name": "v_CricketShot_g14_c07.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\CricketShot\\v_CricketShot_g14_c07.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "CricketShot",
+    "video_name": "v_CricketShot_g15_c01.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\CricketShot\\v_CricketShot_g15_c01.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "CricketShot",
+    "video_name": "v_CricketShot_g15_c02.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\CricketShot\\v_CricketShot_g15_c02.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "CricketShot",
+    "video_name": "v_CricketShot_g15_c03.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\CricketShot\\v_CricketShot_g15_c03.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "CricketShot",
+    "video_name": "v_CricketShot_g15_c04.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\CricketShot\\v_CricketShot_g15_c04.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "CricketShot",
+    "video_name": "v_CricketShot_g15_c05.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\CricketShot\\v_CricketShot_g15_c05.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "CricketShot",
+    "video_name": "v_CricketShot_g15_c06.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\CricketShot\\v_CricketShot_g15_c06.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "CricketShot",
+    "video_name": "v_CricketShot_g15_c07.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\CricketShot\\v_CricketShot_g15_c07.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "CricketShot",
+    "video_name": "v_CricketShot_g16_c01.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\CricketShot\\v_CricketShot_g16_c01.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "CricketShot",
+    "video_name": "v_CricketShot_g16_c02.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\CricketShot\\v_CricketShot_g16_c02.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "CricketShot",
+    "video_name": "v_CricketShot_g16_c03.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\CricketShot\\v_CricketShot_g16_c03.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "CricketShot",
+    "video_name": "v_CricketShot_g16_c04.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\CricketShot\\v_CricketShot_g16_c04.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "CricketShot",
+    "video_name": "v_CricketShot_g16_c05.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\CricketShot\\v_CricketShot_g16_c05.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "CricketShot",
+    "video_name": "v_CricketShot_g16_c06.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\CricketShot\\v_CricketShot_g16_c06.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "CricketShot",
+    "video_name": "v_CricketShot_g16_c07.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\CricketShot\\v_CricketShot_g16_c07.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "CricketShot",
+    "video_name": "v_CricketShot_g17_c01.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\CricketShot\\v_CricketShot_g17_c01.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "CricketShot",
+    "video_name": "v_CricketShot_g17_c02.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\CricketShot\\v_CricketShot_g17_c02.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "CricketShot",
+    "video_name": "v_CricketShot_g17_c03.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\CricketShot\\v_CricketShot_g17_c03.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "CricketShot",
+    "video_name": "v_CricketShot_g17_c04.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\CricketShot\\v_CricketShot_g17_c04.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "CricketShot",
+    "video_name": "v_CricketShot_g17_c05.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\CricketShot\\v_CricketShot_g17_c05.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "CricketShot",
+    "video_name": "v_CricketShot_g17_c06.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\CricketShot\\v_CricketShot_g17_c06.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "CricketShot",
+    "video_name": "v_CricketShot_g18_c01.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\CricketShot\\v_CricketShot_g18_c01.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "CricketShot",
+    "video_name": "v_CricketShot_g18_c02.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\CricketShot\\v_CricketShot_g18_c02.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "CricketShot",
+    "video_name": "v_CricketShot_g18_c03.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\CricketShot\\v_CricketShot_g18_c03.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "CricketShot",
+    "video_name": "v_CricketShot_g18_c04.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\CricketShot\\v_CricketShot_g18_c04.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "CricketShot",
+    "video_name": "v_CricketShot_g18_c05.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\CricketShot\\v_CricketShot_g18_c05.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "CricketShot",
+    "video_name": "v_CricketShot_g19_c01.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\CricketShot\\v_CricketShot_g19_c01.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "CricketShot",
+    "video_name": "v_CricketShot_g19_c02.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\CricketShot\\v_CricketShot_g19_c02.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "CricketShot",
+    "video_name": "v_CricketShot_g19_c03.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\CricketShot\\v_CricketShot_g19_c03.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "CricketShot",
+    "video_name": "v_CricketShot_g19_c04.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\CricketShot\\v_CricketShot_g19_c04.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "CricketShot",
+    "video_name": "v_CricketShot_g19_c05.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\CricketShot\\v_CricketShot_g19_c05.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "CricketShot",
+    "video_name": "v_CricketShot_g20_c01.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\CricketShot\\v_CricketShot_g20_c01.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "CricketShot",
+    "video_name": "v_CricketShot_g20_c02.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\CricketShot\\v_CricketShot_g20_c02.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "CricketShot",
+    "video_name": "v_CricketShot_g20_c03.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\CricketShot\\v_CricketShot_g20_c03.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "CricketShot",
+    "video_name": "v_CricketShot_g20_c04.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\CricketShot\\v_CricketShot_g20_c04.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "CricketShot",
+    "video_name": "v_CricketShot_g20_c05.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\CricketShot\\v_CricketShot_g20_c05.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "CricketShot",
+    "video_name": "v_CricketShot_g20_c06.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\CricketShot\\v_CricketShot_g20_c06.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "CricketShot",
+    "video_name": "v_CricketShot_g20_c07.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\CricketShot\\v_CricketShot_g20_c07.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "CricketShot",
+    "video_name": "v_CricketShot_g21_c01.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\CricketShot\\v_CricketShot_g21_c01.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "CricketShot",
+    "video_name": "v_CricketShot_g21_c02.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\CricketShot\\v_CricketShot_g21_c02.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "CricketShot",
+    "video_name": "v_CricketShot_g21_c03.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\CricketShot\\v_CricketShot_g21_c03.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "CricketShot",
+    "video_name": "v_CricketShot_g21_c04.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\CricketShot\\v_CricketShot_g21_c04.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "CricketShot",
+    "video_name": "v_CricketShot_g21_c05.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\CricketShot\\v_CricketShot_g21_c05.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "CricketShot",
+    "video_name": "v_CricketShot_g21_c06.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\CricketShot\\v_CricketShot_g21_c06.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "CricketShot",
+    "video_name": "v_CricketShot_g22_c01.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\CricketShot\\v_CricketShot_g22_c01.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "CricketShot",
+    "video_name": "v_CricketShot_g22_c02.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\CricketShot\\v_CricketShot_g22_c02.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "CricketShot",
+    "video_name": "v_CricketShot_g22_c03.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\CricketShot\\v_CricketShot_g22_c03.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "CricketShot",
+    "video_name": "v_CricketShot_g22_c04.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\CricketShot\\v_CricketShot_g22_c04.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "CricketShot",
+    "video_name": "v_CricketShot_g22_c05.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\CricketShot\\v_CricketShot_g22_c05.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "CricketShot",
+    "video_name": "v_CricketShot_g22_c06.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\CricketShot\\v_CricketShot_g22_c06.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "CricketShot",
+    "video_name": "v_CricketShot_g22_c07.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\CricketShot\\v_CricketShot_g22_c07.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "CricketShot",
+    "video_name": "v_CricketShot_g23_c01.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\CricketShot\\v_CricketShot_g23_c01.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
     "label": "PlayingGuitar",
     "video_name": "v_PlayingGuitar_g08_c01.avi",
     "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\PlayingGuitar\\v_PlayingGuitar_g08_c01.npz",
@@ -641,6 +1121,486 @@
   },
   {
     "split": "train",
+    "label": "PlayingGuitar",
+    "video_name": "v_PlayingGuitar_g14_c02.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\PlayingGuitar\\v_PlayingGuitar_g14_c02.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "PlayingGuitar",
+    "video_name": "v_PlayingGuitar_g14_c03.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\PlayingGuitar\\v_PlayingGuitar_g14_c03.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "PlayingGuitar",
+    "video_name": "v_PlayingGuitar_g14_c04.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\PlayingGuitar\\v_PlayingGuitar_g14_c04.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "PlayingGuitar",
+    "video_name": "v_PlayingGuitar_g14_c05.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\PlayingGuitar\\v_PlayingGuitar_g14_c05.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "PlayingGuitar",
+    "video_name": "v_PlayingGuitar_g14_c06.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\PlayingGuitar\\v_PlayingGuitar_g14_c06.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "PlayingGuitar",
+    "video_name": "v_PlayingGuitar_g14_c07.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\PlayingGuitar\\v_PlayingGuitar_g14_c07.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "PlayingGuitar",
+    "video_name": "v_PlayingGuitar_g15_c01.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\PlayingGuitar\\v_PlayingGuitar_g15_c01.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "PlayingGuitar",
+    "video_name": "v_PlayingGuitar_g15_c02.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\PlayingGuitar\\v_PlayingGuitar_g15_c02.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "PlayingGuitar",
+    "video_name": "v_PlayingGuitar_g15_c03.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\PlayingGuitar\\v_PlayingGuitar_g15_c03.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "PlayingGuitar",
+    "video_name": "v_PlayingGuitar_g15_c04.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\PlayingGuitar\\v_PlayingGuitar_g15_c04.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "PlayingGuitar",
+    "video_name": "v_PlayingGuitar_g15_c05.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\PlayingGuitar\\v_PlayingGuitar_g15_c05.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "PlayingGuitar",
+    "video_name": "v_PlayingGuitar_g15_c06.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\PlayingGuitar\\v_PlayingGuitar_g15_c06.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "PlayingGuitar",
+    "video_name": "v_PlayingGuitar_g15_c07.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\PlayingGuitar\\v_PlayingGuitar_g15_c07.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "PlayingGuitar",
+    "video_name": "v_PlayingGuitar_g16_c01.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\PlayingGuitar\\v_PlayingGuitar_g16_c01.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "PlayingGuitar",
+    "video_name": "v_PlayingGuitar_g16_c02.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\PlayingGuitar\\v_PlayingGuitar_g16_c02.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "PlayingGuitar",
+    "video_name": "v_PlayingGuitar_g16_c03.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\PlayingGuitar\\v_PlayingGuitar_g16_c03.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "PlayingGuitar",
+    "video_name": "v_PlayingGuitar_g16_c04.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\PlayingGuitar\\v_PlayingGuitar_g16_c04.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "PlayingGuitar",
+    "video_name": "v_PlayingGuitar_g16_c05.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\PlayingGuitar\\v_PlayingGuitar_g16_c05.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "PlayingGuitar",
+    "video_name": "v_PlayingGuitar_g16_c06.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\PlayingGuitar\\v_PlayingGuitar_g16_c06.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "PlayingGuitar",
+    "video_name": "v_PlayingGuitar_g16_c07.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\PlayingGuitar\\v_PlayingGuitar_g16_c07.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "PlayingGuitar",
+    "video_name": "v_PlayingGuitar_g17_c01.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\PlayingGuitar\\v_PlayingGuitar_g17_c01.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "PlayingGuitar",
+    "video_name": "v_PlayingGuitar_g17_c02.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\PlayingGuitar\\v_PlayingGuitar_g17_c02.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "PlayingGuitar",
+    "video_name": "v_PlayingGuitar_g17_c03.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\PlayingGuitar\\v_PlayingGuitar_g17_c03.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "PlayingGuitar",
+    "video_name": "v_PlayingGuitar_g17_c04.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\PlayingGuitar\\v_PlayingGuitar_g17_c04.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "PlayingGuitar",
+    "video_name": "v_PlayingGuitar_g17_c05.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\PlayingGuitar\\v_PlayingGuitar_g17_c05.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "PlayingGuitar",
+    "video_name": "v_PlayingGuitar_g17_c06.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\PlayingGuitar\\v_PlayingGuitar_g17_c06.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "PlayingGuitar",
+    "video_name": "v_PlayingGuitar_g17_c07.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\PlayingGuitar\\v_PlayingGuitar_g17_c07.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "PlayingGuitar",
+    "video_name": "v_PlayingGuitar_g18_c01.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\PlayingGuitar\\v_PlayingGuitar_g18_c01.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "PlayingGuitar",
+    "video_name": "v_PlayingGuitar_g18_c02.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\PlayingGuitar\\v_PlayingGuitar_g18_c02.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "PlayingGuitar",
+    "video_name": "v_PlayingGuitar_g18_c03.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\PlayingGuitar\\v_PlayingGuitar_g18_c03.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "PlayingGuitar",
+    "video_name": "v_PlayingGuitar_g18_c04.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\PlayingGuitar\\v_PlayingGuitar_g18_c04.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "PlayingGuitar",
+    "video_name": "v_PlayingGuitar_g18_c05.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\PlayingGuitar\\v_PlayingGuitar_g18_c05.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "PlayingGuitar",
+    "video_name": "v_PlayingGuitar_g18_c06.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\PlayingGuitar\\v_PlayingGuitar_g18_c06.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "PlayingGuitar",
+    "video_name": "v_PlayingGuitar_g18_c07.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\PlayingGuitar\\v_PlayingGuitar_g18_c07.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "PlayingGuitar",
+    "video_name": "v_PlayingGuitar_g19_c01.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\PlayingGuitar\\v_PlayingGuitar_g19_c01.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "PlayingGuitar",
+    "video_name": "v_PlayingGuitar_g19_c02.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\PlayingGuitar\\v_PlayingGuitar_g19_c02.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "PlayingGuitar",
+    "video_name": "v_PlayingGuitar_g19_c03.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\PlayingGuitar\\v_PlayingGuitar_g19_c03.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "PlayingGuitar",
+    "video_name": "v_PlayingGuitar_g19_c04.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\PlayingGuitar\\v_PlayingGuitar_g19_c04.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "PlayingGuitar",
+    "video_name": "v_PlayingGuitar_g19_c05.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\PlayingGuitar\\v_PlayingGuitar_g19_c05.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "PlayingGuitar",
+    "video_name": "v_PlayingGuitar_g19_c06.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\PlayingGuitar\\v_PlayingGuitar_g19_c06.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "PlayingGuitar",
+    "video_name": "v_PlayingGuitar_g19_c07.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\PlayingGuitar\\v_PlayingGuitar_g19_c07.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "PlayingGuitar",
+    "video_name": "v_PlayingGuitar_g20_c01.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\PlayingGuitar\\v_PlayingGuitar_g20_c01.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "PlayingGuitar",
+    "video_name": "v_PlayingGuitar_g20_c02.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\PlayingGuitar\\v_PlayingGuitar_g20_c02.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "PlayingGuitar",
+    "video_name": "v_PlayingGuitar_g20_c03.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\PlayingGuitar\\v_PlayingGuitar_g20_c03.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "PlayingGuitar",
+    "video_name": "v_PlayingGuitar_g20_c04.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\PlayingGuitar\\v_PlayingGuitar_g20_c04.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "PlayingGuitar",
+    "video_name": "v_PlayingGuitar_g20_c05.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\PlayingGuitar\\v_PlayingGuitar_g20_c05.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "PlayingGuitar",
+    "video_name": "v_PlayingGuitar_g20_c06.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\PlayingGuitar\\v_PlayingGuitar_g20_c06.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "PlayingGuitar",
+    "video_name": "v_PlayingGuitar_g20_c07.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\PlayingGuitar\\v_PlayingGuitar_g20_c07.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "PlayingGuitar",
+    "video_name": "v_PlayingGuitar_g21_c01.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\PlayingGuitar\\v_PlayingGuitar_g21_c01.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "PlayingGuitar",
+    "video_name": "v_PlayingGuitar_g21_c02.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\PlayingGuitar\\v_PlayingGuitar_g21_c02.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "PlayingGuitar",
+    "video_name": "v_PlayingGuitar_g21_c03.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\PlayingGuitar\\v_PlayingGuitar_g21_c03.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "PlayingGuitar",
+    "video_name": "v_PlayingGuitar_g21_c04.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\PlayingGuitar\\v_PlayingGuitar_g21_c04.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "PlayingGuitar",
+    "video_name": "v_PlayingGuitar_g21_c05.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\PlayingGuitar\\v_PlayingGuitar_g21_c05.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "PlayingGuitar",
+    "video_name": "v_PlayingGuitar_g21_c06.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\PlayingGuitar\\v_PlayingGuitar_g21_c06.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "PlayingGuitar",
+    "video_name": "v_PlayingGuitar_g22_c01.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\PlayingGuitar\\v_PlayingGuitar_g22_c01.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "PlayingGuitar",
+    "video_name": "v_PlayingGuitar_g22_c02.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\PlayingGuitar\\v_PlayingGuitar_g22_c02.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "PlayingGuitar",
+    "video_name": "v_PlayingGuitar_g22_c03.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\PlayingGuitar\\v_PlayingGuitar_g22_c03.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "PlayingGuitar",
+    "video_name": "v_PlayingGuitar_g22_c04.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\PlayingGuitar\\v_PlayingGuitar_g22_c04.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "PlayingGuitar",
+    "video_name": "v_PlayingGuitar_g22_c05.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\PlayingGuitar\\v_PlayingGuitar_g22_c05.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "PlayingGuitar",
+    "video_name": "v_PlayingGuitar_g23_c01.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\PlayingGuitar\\v_PlayingGuitar_g23_c01.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
     "label": "Punch",
     "video_name": "v_Punch_g08_c01.avi",
     "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\Punch\\v_Punch_g08_c01.npz",
@@ -956,6 +1916,486 @@
     "label": "Punch",
     "video_name": "v_Punch_g13_c06.avi",
     "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\Punch\\v_Punch_g13_c06.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "Punch",
+    "video_name": "v_Punch_g13_c07.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\Punch\\v_Punch_g13_c07.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "Punch",
+    "video_name": "v_Punch_g14_c01.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\Punch\\v_Punch_g14_c01.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "Punch",
+    "video_name": "v_Punch_g14_c02.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\Punch\\v_Punch_g14_c02.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "Punch",
+    "video_name": "v_Punch_g14_c03.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\Punch\\v_Punch_g14_c03.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "Punch",
+    "video_name": "v_Punch_g14_c04.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\Punch\\v_Punch_g14_c04.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "Punch",
+    "video_name": "v_Punch_g14_c05.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\Punch\\v_Punch_g14_c05.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "Punch",
+    "video_name": "v_Punch_g14_c06.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\Punch\\v_Punch_g14_c06.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "Punch",
+    "video_name": "v_Punch_g14_c07.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\Punch\\v_Punch_g14_c07.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "Punch",
+    "video_name": "v_Punch_g15_c01.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\Punch\\v_Punch_g15_c01.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "Punch",
+    "video_name": "v_Punch_g15_c02.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\Punch\\v_Punch_g15_c02.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "Punch",
+    "video_name": "v_Punch_g15_c03.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\Punch\\v_Punch_g15_c03.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "Punch",
+    "video_name": "v_Punch_g15_c04.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\Punch\\v_Punch_g15_c04.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "Punch",
+    "video_name": "v_Punch_g15_c05.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\Punch\\v_Punch_g15_c05.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "Punch",
+    "video_name": "v_Punch_g15_c06.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\Punch\\v_Punch_g15_c06.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "Punch",
+    "video_name": "v_Punch_g16_c01.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\Punch\\v_Punch_g16_c01.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "Punch",
+    "video_name": "v_Punch_g16_c02.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\Punch\\v_Punch_g16_c02.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "Punch",
+    "video_name": "v_Punch_g16_c03.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\Punch\\v_Punch_g16_c03.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "Punch",
+    "video_name": "v_Punch_g16_c04.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\Punch\\v_Punch_g16_c04.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "Punch",
+    "video_name": "v_Punch_g16_c05.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\Punch\\v_Punch_g16_c05.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "Punch",
+    "video_name": "v_Punch_g16_c06.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\Punch\\v_Punch_g16_c06.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "Punch",
+    "video_name": "v_Punch_g16_c07.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\Punch\\v_Punch_g16_c07.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "Punch",
+    "video_name": "v_Punch_g17_c01.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\Punch\\v_Punch_g17_c01.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "Punch",
+    "video_name": "v_Punch_g17_c02.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\Punch\\v_Punch_g17_c02.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "Punch",
+    "video_name": "v_Punch_g17_c03.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\Punch\\v_Punch_g17_c03.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "Punch",
+    "video_name": "v_Punch_g17_c04.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\Punch\\v_Punch_g17_c04.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "Punch",
+    "video_name": "v_Punch_g17_c05.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\Punch\\v_Punch_g17_c05.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "Punch",
+    "video_name": "v_Punch_g17_c06.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\Punch\\v_Punch_g17_c06.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "Punch",
+    "video_name": "v_Punch_g17_c07.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\Punch\\v_Punch_g17_c07.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "Punch",
+    "video_name": "v_Punch_g18_c01.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\Punch\\v_Punch_g18_c01.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "Punch",
+    "video_name": "v_Punch_g18_c02.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\Punch\\v_Punch_g18_c02.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "Punch",
+    "video_name": "v_Punch_g18_c03.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\Punch\\v_Punch_g18_c03.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "Punch",
+    "video_name": "v_Punch_g18_c04.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\Punch\\v_Punch_g18_c04.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "Punch",
+    "video_name": "v_Punch_g18_c05.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\Punch\\v_Punch_g18_c05.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "Punch",
+    "video_name": "v_Punch_g18_c06.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\Punch\\v_Punch_g18_c06.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "Punch",
+    "video_name": "v_Punch_g18_c07.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\Punch\\v_Punch_g18_c07.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "Punch",
+    "video_name": "v_Punch_g19_c01.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\Punch\\v_Punch_g19_c01.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "Punch",
+    "video_name": "v_Punch_g19_c02.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\Punch\\v_Punch_g19_c02.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "Punch",
+    "video_name": "v_Punch_g19_c03.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\Punch\\v_Punch_g19_c03.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "Punch",
+    "video_name": "v_Punch_g19_c04.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\Punch\\v_Punch_g19_c04.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "Punch",
+    "video_name": "v_Punch_g19_c05.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\Punch\\v_Punch_g19_c05.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "Punch",
+    "video_name": "v_Punch_g19_c06.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\Punch\\v_Punch_g19_c06.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "Punch",
+    "video_name": "v_Punch_g19_c07.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\Punch\\v_Punch_g19_c07.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "Punch",
+    "video_name": "v_Punch_g20_c01.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\Punch\\v_Punch_g20_c01.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "Punch",
+    "video_name": "v_Punch_g20_c02.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\Punch\\v_Punch_g20_c02.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "Punch",
+    "video_name": "v_Punch_g20_c03.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\Punch\\v_Punch_g20_c03.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "Punch",
+    "video_name": "v_Punch_g20_c04.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\Punch\\v_Punch_g20_c04.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "Punch",
+    "video_name": "v_Punch_g21_c01.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\Punch\\v_Punch_g21_c01.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "Punch",
+    "video_name": "v_Punch_g21_c02.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\Punch\\v_Punch_g21_c02.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "Punch",
+    "video_name": "v_Punch_g21_c03.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\Punch\\v_Punch_g21_c03.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "Punch",
+    "video_name": "v_Punch_g21_c04.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\Punch\\v_Punch_g21_c04.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "Punch",
+    "video_name": "v_Punch_g21_c05.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\Punch\\v_Punch_g21_c05.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "Punch",
+    "video_name": "v_Punch_g21_c06.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\Punch\\v_Punch_g21_c06.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "Punch",
+    "video_name": "v_Punch_g21_c07.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\Punch\\v_Punch_g21_c07.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "Punch",
+    "video_name": "v_Punch_g22_c01.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\Punch\\v_Punch_g22_c01.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "Punch",
+    "video_name": "v_Punch_g22_c02.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\Punch\\v_Punch_g22_c02.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "Punch",
+    "video_name": "v_Punch_g22_c03.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\Punch\\v_Punch_g22_c03.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "Punch",
+    "video_name": "v_Punch_g22_c04.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\Punch\\v_Punch_g22_c04.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "Punch",
+    "video_name": "v_Punch_g22_c05.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\Punch\\v_Punch_g22_c05.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "Punch",
+    "video_name": "v_Punch_g22_c06.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\Punch\\v_Punch_g22_c06.npz",
+    "frames_count": 16,
+    "frame_size": 64
+  },
+  {
+    "split": "train",
+    "label": "Punch",
+    "video_name": "v_Punch_g22_c07.avi",
+    "cache_path": "C:\\Users\\Mega Store\\Downloads\\LSTM PROJECT\\data\\python_sequences\\img_64_seq_16\\train\\Punch\\v_Punch_g22_c07.npz",
     "frames_count": 16,
     "frame_size": 64
   }

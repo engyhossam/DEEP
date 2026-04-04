@@ -19,13 +19,13 @@ The model classifies short video sequences into:
 Open PowerShell inside `cnn_lstm_project` and run:
 
 ```powershell
-python python_pipeline\train_model.py --train-limit-per-class 40 --test-limit-per-class 12 --image-size 64 --sequence-length 16 --epochs 20 --batch-size 8 --validation-size 0.2 --learning-rate 0.001 --weight-decay 0.0001 --hidden-size 128 --feature-dim 128
+python python_pipeline\train_model.py --train-limit-per-class 100 --test-limit-per-class 12 --image-size 64 --sequence-length 16 --epochs 25 --batch-size 8 --validation-size 0.2 --learning-rate 0.001 --weight-decay 0.0001 --hidden-size 128 --feature-dim 128 --encoder simple --use-augmentation
 ```
 
 If you want to regenerate the cached sequences first:
 
 ```powershell
-python python_pipeline\preprocess_dataset.py --train-limit-per-class 40 --test-limit-per-class 12 --image-size 64 --sequence-length 16 --force
+python python_pipeline\preprocess_dataset.py --train-limit-per-class 100 --test-limit-per-class 12 --image-size 64 --sequence-length 16 --force
 ```
 
 ## Main Output Files
@@ -36,5 +36,5 @@ python python_pipeline\preprocess_dataset.py --train-limit-per-class 40 --test-l
 - `results/python_cnn_lstm/classification_report.txt`
 
 ## Final Result
-- Test accuracy: 86.11%
-- Test loss: 0.4740
+- Best stable test accuracy: 88.89%
+- Test loss: 0.4166

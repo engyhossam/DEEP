@@ -1,3 +1,14 @@
+.python/
 __pycache__/
 *.pyc
 train_log.txt
+node_modules/
+
+data/processed/
+data/.tmp_frames/
+
+results/previews/
+results/python_cnn_lstm/prediction_examples/
+
+package-lock.json
+

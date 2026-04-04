@@ -15,6 +15,7 @@ import torch
 from torch import nn
 from torch.utils.data import DataLoader, Dataset
 from tqdm import tqdm
+from torchvision.models import ResNet18_Weights, resnet18
 
 ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
@@ -36,18 +37,23 @@ from python_pipeline.common import (
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Train a CNN-LSTM on cached video frame sequences.")
-    parser.add_argument("--train-limit-per-class", type=int, default=40)
+    parser.add_argument("--seed", type=int, default=42)
+    parser.add_argument("--train-limit-per-class", type=int, default=100)
     parser.add_argument("--test-limit-per-class", type=int, default=12)
     parser.add_argument("--image-size", type=int, default=64)
     parser.add_argument("--sequence-length", type=int, default=16)
-    parser.add_argument("--epochs", type=int, default=20)
+    parser.add_argument("--epochs", type=int, default=25)
     parser.add_argument("--batch-size", type=int, default=8)
     parser.add_argument("--validation-size", type=float, default=0.2)
     parser.add_argument("--learning-rate", type=float, default=1e-3)
     parser.add_argument("--weight-decay", type=float, default=1e-4)
     parser.add_argument("--hidden-size", type=int, default=128)
     parser.add_argument("--feature-dim", type=int, default=128)
+    parser.add_argument("--encoder", choices=["simple", "resnet18"], default="simple")
+    parser.add_argument("--freeze-backbone", action="store_true")
     parser.add_argument("--use-augmentation", action="store_true")
+    parser.add_argument("--label-smoothing", type=float, default=0.05)
+    parser.add_argument("--class-weights", type=float, nargs=len(SELECTED_CLASSES), default=None)
     return parser.parse_args()
 
 
@@ -78,8 +84,16 @@ class SequenceDataset(Dataset):
         if self.training:
             if torch.rand(1).item() < 0.5:
                 tensor = torch.flip(tensor, dims=[3])
-            brightness_scale = 0.9 + 0.2 * torch.rand(1).item()
+            brightness_scale = 0.85 + 0.30 * torch.rand(1).item()
+            contrast_scale = 0.85 + 0.30 * torch.rand(1).item()
+            tensor = torch.clamp((tensor - 0.5) * contrast_scale + 0.5, 0.0, 1.0)
             tensor = torch.clamp(tensor * brightness_scale, 0.0, 1.0)
+            padded = torch.nn.functional.pad(tensor, (4, 4, 4, 4), mode="reflect")
+            top = torch.randint(0, 9, (1,)).item()
+            left = torch.randint(0, 9, (1,)).item()
+            tensor = padded[:, :, top : top + tensor.shape[2], left : left + tensor.shape[3]]
+            noise = 0.02 * torch.randn_like(tensor)
+            tensor = torch.clamp(tensor + noise, 0.0, 1.0)
         tensor = (tensor - self.mean) / self.std
         label = self.class_to_index[item["label"]]
         return tensor, label, item
@@ -104,6 +118,7 @@ class CNNEncoder(nn.Module):
             nn.Conv2d(64, 128, kernel_size=3, padding=1),
             nn.BatchNorm2d(128),
             nn.ReLU(inplace=True),
+            nn.Dropout2d(0.15),
             nn.AdaptiveAvgPool2d((1, 1)),
         )
         self.projection = nn.Linear(128, feature_dim)
@@ -114,10 +129,37 @@ class CNNEncoder(nn.Module):
         return self.projection(x)
 
 
-class CNNLSTM(nn.Module):
-    def __init__(self, feature_dim: int, hidden_size: int, num_classes: int) -> None:
+class ResNet18Encoder(nn.Module):
+    def __init__(self, feature_dim: int, freeze_backbone: bool) -> None:
         super().__init__()
-        self.encoder = CNNEncoder(feature_dim=feature_dim)
+        weights = ResNet18_Weights.DEFAULT
+        backbone = resnet18(weights=weights)
+        self.features = nn.Sequential(*list(backbone.children())[:-1])
+        if freeze_backbone:
+            for parameter in self.features.parameters():
+                parameter.requires_grad = False
+        self.projection = nn.Linear(backbone.fc.in_features, feature_dim)
+
+    def forward(self, x: torch.Tensor) -> torch.Tensor:
+        x = self.features(x)
+        x = x.flatten(1)
+        return self.projection(x)
+
+
+class CNNLSTM(nn.Module):
+    def __init__(
+        self,
+        feature_dim: int,
+        hidden_size: int,
+        num_classes: int,
+        encoder_name: str,
+        freeze_backbone: bool,
+    ) -> None:
+        super().__init__()
+        if encoder_name == "resnet18":
+            self.encoder = ResNet18Encoder(feature_dim=feature_dim, freeze_backbone=freeze_backbone)
+        else:
+            self.encoder = CNNEncoder(feature_dim=feature_dim)
         self.lstm = nn.LSTM(
             input_size=feature_dim,
             hidden_size=hidden_size,
@@ -125,9 +167,10 @@ class CNNLSTM(nn.Module):
             bidirectional=True,
         )
         lstm_output_dim = hidden_size * 2
+        self.attention = nn.Linear(lstm_output_dim, 1)
         self.classifier = nn.Sequential(
             nn.Dropout(0.3),
-            nn.Linear(lstm_output_dim, 64),
+            nn.Linear(lstm_output_dim * 2, 64),
             nn.ReLU(inplace=True),
             nn.Dropout(0.2),
             nn.Linear(64, num_classes),
@@ -139,7 +182,11 @@ class CNNLSTM(nn.Module):
         features = self.encoder(flattened)
         features = features.view(batch_size, sequence_length, -1)
         outputs, _ = self.lstm(features)
-        return self.classifier(outputs[:, -1, :])
+        attention_scores = torch.softmax(self.attention(outputs), dim=1)
+        context = torch.sum(outputs * attention_scores, dim=1)
+        last_output = outputs[:, -1, :]
+        combined = torch.cat([last_output, context], dim=1)
+        return self.classifier(combined)
 
 
 def load_manifests(cache_dir: Path) -> tuple[list[dict], list[dict], dict]:
@@ -466,7 +513,7 @@ Human Activity Recognition from ordered video frame sequences.
 
 def main() -> None:
     args = parse_args()
-    set_seed()
+    set_seed(args.seed)
 
     cache_dir = cache_root(args.image_size, args.sequence_length)
     train_manifest, test_manifest, preprocess_config = load_manifests(cache_dir)
@@ -488,6 +535,9 @@ def main() -> None:
     )
 
     mean, std = compute_mean_std(train_items)
+    if args.encoder == "resnet18":
+        mean = np.array([0.485, 0.456, 0.406], dtype=np.float32)
+        std = np.array([0.229, 0.224, 0.225], dtype=np.float32)
     class_to_index = {label: index for index, label in enumerate(SELECTED_CLASSES)}
 
     train_dataset = SequenceDataset(
@@ -527,9 +577,15 @@ def main() -> None:
         feature_dim=args.feature_dim,
         hidden_size=args.hidden_size,
         num_classes=len(SELECTED_CLASSES),
+        encoder_name=args.encoder,
+        freeze_backbone=args.freeze_backbone,
     ).to(device)
 
-    criterion = nn.CrossEntropyLoss()
+    loss_weights = None
+    if args.class_weights is not None:
+        loss_weights = torch.tensor(args.class_weights, dtype=torch.float32, device=device)
+
+    criterion = nn.CrossEntropyLoss(weight=loss_weights, label_smoothing=args.label_smoothing)
     optimizer = torch.optim.Adam(
         model.parameters(),
         lr=args.learning_rate,
@@ -602,6 +658,7 @@ def main() -> None:
         "train_videos": len(train_manifest),
         "validation_videos": len(val_items),
         "test_videos": len(test_manifest),
+        "seed": args.seed,
         "image_size": args.image_size,
         "sequence_length": args.sequence_length,
         "epochs": args.epochs,
@@ -611,7 +668,11 @@ def main() -> None:
         "weight_decay": args.weight_decay,
         "feature_dim": args.feature_dim,
         "hidden_size": args.hidden_size,
+        "encoder": args.encoder,
+        "freeze_backbone": args.freeze_backbone,
         "use_augmentation": args.use_augmentation,
+        "label_smoothing": args.label_smoothing,
+        "class_weights": args.class_weights,
         "normalization_mean": mean.tolist(),
         "normalization_std": std.tolist(),
         "best_val_accuracy": best_val_accuracy,

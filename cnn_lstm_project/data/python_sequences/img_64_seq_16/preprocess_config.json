@@ -4,10 +4,10 @@
     "PlayingGuitar",
     "Punch"
   ],
-  "train_limit_per_class": 40,
+  "train_limit_per_class": 100,
   "test_limit_per_class": 12,
   "image_size": 64,
   "sequence_length": 16,
-  "train_videos": 120,
+  "train_videos": 300,
   "test_videos": 36
 }
